@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Register</h2>
+    <form onsubmit="handleRegister(event)">
+      <div class="input-group">
+        <input type="text" id="regName" placeholder="Full Name" required>
+      </div>
+      <div class="input-group">
+        <input type="email" id="regEmail" placeholder="Email" required>
+      </div>
+      <div class="input-group">
+        <input type="password" id="regPassword" placeholder="Password" required>
+      </div>
+      <div class="input-group">
+        <select id="regRole" required>
+          <option value="">Select Role</option>
+          <option value="user">User</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <button type="submit">Register</button>
+    </form>
+    <p class="redirect">Already have an account? <a href="index.html">Login</a></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

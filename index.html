@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Auth App</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .login-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      width: 100%;
+      max-width: 1000px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+      padding: 50px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .login-left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .login-left h1 {
+      font-size: 2.2rem;
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .login-left p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .login-left img {
+      width: 100%;
+      max-width: 300px;
+      margin-top: 20px;
+      border-radius: 12px;
+    }
+
+    .login-right {
+      flex: 1;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    .login-right h2 {
+      margin-bottom: 20px;
+      color: #333;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="login-wrapper">
+    
+    <!-- Left Side -->
+    <div class="login-left">
+      <h1>Welcome Back 👋</h1>
+      <p>Access your personalized dashboard and explore exclusive features.  
+      Manage your account securely with modern authentication.</p>
+      <!-- ✅ Working illustration -->
+      <img src="https://tse1.mm.bing.net/th/id/OIP.Am255yL55zyMp_KP5qDDoAHaFj?pid=Api&P=0&h=180" alt="Login Illustration">
+    </div>
+
+    <!-- Right Side -->
+    <div class="login-right">
+      <h2>Login to Continue</h2>
+      <form onsubmit="handleLogin(event)">
+        <div class="input-group">
+          <input type="email" id="loginEmail" placeholder="Email" required>
+        </div>
+        <div class="input-group">
+          <input type="password" id="loginPassword" placeholder="Password" required>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+      <p class="redirect">Don’t have an account? <a href="register.html">Register</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
